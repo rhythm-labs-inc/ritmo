@@ -68,6 +68,8 @@ Sources: [MCP HTTP authorization](https://modelcontextprotocol.io/specification/
 
 **Current portal requirements and Ritmo coverage**
 
+[docs:submission] The November 24, 2026 automated retrieval of the [submission guide](https://developers.openai.com/plugins/deploy/submission) adds a maximum of 25 discovery terms in the optional `keywords` array when submitting a plugin or an update for public distribution. Ritmo's configuration and draft package export do not expose this plugin metadata field or validate its count. Check the uploaded plugin metadata separately; local validation does not enforce this limit. Human policy verification and actual portal validation remain pending.
+
 [docs:submission] The official [submission guide](https://developers.openai.com/plugins/deploy/submission), retrieved by the automated monitor on October 10, 2026, specifies exactly five positive and three negative cases for initial MCP review, a demo-recording URL, and all four website/support/privacy/terms URLs. Uploads may contain partial case lists; this does not satisfy final review requirements. Skills-only plugins do not need MCP review cases or a demo recording.
 
 [docs:submission] The November 6, 2026 automated retrieval of the same guide removes `interface.screenshots` from its field table and package examples, along with the earlier optional-screenshot wording. The official documentation mirror also removes screenshot dimensions, per-prompt guidance and screenshot-specific submission errors. This documents removal of the guidance, not proof that the portal rejects existing screenshot fields or packages. Actual portal behavior remains unverified; do not infer a new screenshot prohibition or delete existing assets from this change alone.
