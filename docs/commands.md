@@ -40,6 +40,7 @@ Use `--host chatgpt` for ChatGPT compatibility checks and its widget bridge. Use
 Commands show progress, findings, and a suggested next step. Use JSON or JUnit output when another tool needs to read the results.
 
 - `validate` exits 1 for failing findings. Add `--fail-on warn` to fail on warnings too.
+- The `widget/domain` hint asks for the app domain, separate from ChatGPT's generated sandbox origin. Local validation does not verify production origin migration; see [the host contract](apps-sdk-contract.md#3-widget-resources).
 - `test` exits 1 if a case fails or errors.
 - A successful `package` means files were written. It does not run tests or submit the app.
 - `mcp --call`, simulation, and replay execute tools on your server. Use appropriate test data and permissions.
