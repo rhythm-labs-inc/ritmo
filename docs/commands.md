@@ -43,6 +43,7 @@ Commands show progress, findings, and a suggested next step. Use JSON or JUnit o
 - The `widget/domain` hint asks for the app domain, separate from ChatGPT's generated sandbox origin. Local validation does not verify production origin migration; see [the host contract](apps-sdk-contract.md#3-widget-resources).
 - `test` exits 1 if a case fails or errors.
 - A successful `package` means files were written. It does not run tests or submit the app.
+- `package` does not emit or validate the portal's MCP authentication manifest. New public submissions with a fixed remote URL require explicit authentication settings in the ZIP, even with OAuth discovery; see [submission requirements and coverage](apps-sdk-contract.md#8-openai-submission).
 - `mcp --call`, simulation, and replay execute tools on your server. Use appropriate test data and permissions.
 - Normal validation checks metadata and transport. `--no-probe` skips transport probes; `--probe-tools` opts into business-tool calls.
 
