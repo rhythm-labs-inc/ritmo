@@ -109,7 +109,7 @@ export const widgetDomain: Rule = {
         out.push({
           rule: this.id, severity: 'fail', target: t.uri, source: this.source,
           message: 'no _meta.ui.domain on the widget resource',
-          hint: 'Set `_meta.ui.domain` to the origin the widget is served from; required for submission.',
+          hint: 'Set `_meta.ui.domain` to your app domain; required for submission. Keep the generated sandbox origin separate (docs/apps-sdk-contract.md §3).',
         })
       }
     }

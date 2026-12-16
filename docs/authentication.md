@@ -2,6 +2,8 @@
 
 Use your MCP server's OAuth login, bearer token, or custom headers. These credentials are separate from the OpenAI API key used for simulation.
 
+These are local client connection methods. OpenAI's public remote submission path requires a separate MCP manifest with explicit authentication settings; it does not support fixed bearer tokens, API keys or nonempty server headers. Local OAuth discovery does not replace the upload declaration. See [submission requirements and Ritmo coverage](apps-sdk-contract.md#8-openai-submission) before preparing a plugin ZIP.
+
 **Set your server URL first**
 
 From your app's folder, create a configuration if you do not already have one:
